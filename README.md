@@ -47,8 +47,8 @@ lib/
 ## Getting started
 
 ```bash
-git clone https://github.com/DarenAnanta/sugarcane-manager.git
-cd sugarcane-manager
+git clone https://github.com/DarenAnanta/UAS-Mobile.git
+cd UAS-Mobile
 flutter pub get
 flutter run
 ```
